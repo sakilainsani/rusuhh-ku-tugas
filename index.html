@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Sakila Insani</title>
+
+<style>
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Navbar */
+nav{
+    background:#4a90e2;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+nav h1{
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* Section */
+section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+/* Home */
+.home img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid #4a90e2;
+    object-fit:cover;
+    margin-bottom:20px;
+}
+
+.home h2{
+    font-size:35px;
+    margin-bottom:10px;
+}
+
+.home p{
+    font-style:italic;
+    color:#666;
+}
+
+/* Biodata */
+table{
+    margin:auto;
+    width:60%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+table td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:left;
+}
+
+/* Skill */
+progress{
+    width:60%;
+    height:20px;
+    margin-bottom:20px;
+}
+
+/* Card Portfolio */
+.card{
+    width:70%;
+    background:white;
+    margin:20px auto;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+}
+
+/* Kontak */
+#kontak p{
+    margin:10px 0;
+}
+
+/* Footer */
+footer{
+    background:#4a90e2;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:10px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    table,
+    .card,
+    progress{
+        width:90%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h1>Portofolio Sakila</h1>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#biodata">Biodata</a></li>
+        <li><a href="#skill">Skill</a></li>
+        <li><a href="#portfolio">Portofolio</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+    </ul>
+</nav>
+
+<!-- Home -->
+<section id="home" class="home">
+
+    <img src="c:\Users\TEFA 03\Downloads\SAKILA.JPG.jpeg" alt="Foto Profil">
+
+    <h2>Sakila Insani</h2>
+
+    <p>
+        "Jangan takut gagal, karena sukses dimulai dari keberanian mencoba."
+    </p>
+
+</section>
+
+<!-- Biodata -->
+<section id="biodata">
+
+    <h2>Biodata</h2>
+
+    <br>
+
+    <table>
+
+        <tr>
+            <td>Nama</td>
+            <td>: Sakila Insani</td>
+        </tr>
+
+        <tr>
+            <td>Kelas</td>
+            <td>: X TKJ A</td>
+        </tr>
+
+        <tr>
+            <td>Jurusan</td>
+            <td>: TKJ</td>
+        </tr>
+
+        <tr>
+            <td>Hobi</td>
+            <td>: Memasak</td>
+        </tr>
+
+        <tr>
+            <td>Cita-cita</td>
+            <td>: Menjadi Orang Sukses</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- Skill -->
+<section id="skill">
+
+    <h2>Skill</h2>
+
+    <br>
+
+    <p>HTML</p>
+    <progress value="85" max="100"></progress>
+
+    <p>Desain</p>
+    <progress value="80" max="100"></progress>
+
+    <p>Editing</p>
+    <progress value="75" max="100"></progress>
+
+    <p>Gaming</p>
+    <progress value="90" max="100"></progress>
+
+    <p>Public Speaking</p>
+    <progress value="70" max="100"></progress>
+
+</section>
+
+<!-- Portfolio -->
+<section id="portfolio">
+
+    <h2>Portofolio / Karya</h2>
+
+    <div class="card">
+        <h3>Hasil Tugas</h3>
+        <p>Membuat website sederhana menggunakan HTML dan CSS.</p>
+    </div>
+
+    <div class="card">
+        <h3>Desain</h3>
+        <p>Desain poster dan banner menggunakan Canva.</p>
+    </div>
+
+    <div class="card">
+        <h3>Foto Kegiatan</h3>
+        <p>Dokumentasi kegiatan sekolah dan praktik TKJ.</p>
+    </div>
+
+    <div class="card">
+        <h3>Project Sekolah</h3>
+        <p>Instalasi jaringan komputer sederhana.</p>
+    </div>
+
+    <div class="card">
+        <h3>Sertifikat</h3>
+        <p>Sertifikat pelatihan komputer dan desain.</p>
+    </div>
+
+</section>
+
+<!-- Kontak -->
+<section id="kontak">
+
+    <h2>Kontak</h2>
+
+    <br>
+
+    <p>Email: sakilainsani5.com</p>
+    <p>Instagram: @sakilainsani</p>
+    <p>WhatsApp: 085861804237</p>
+
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Sakila Insani</p>
+</footer>
+
+</body>
+</html>
